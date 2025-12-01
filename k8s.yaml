@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: hello-python-pod
+spec:
+  containers:
+    - name: hello-python
+      image: your-dockerhub-user/hello-python:latest
+      imagePullPolicy: Always
